@@ -1,0 +1,22 @@
+AGENTIC RESEARCH OPTIMIZATION: ACCURACY & GENERALIZATION
+============================================================
+
+[INFO] Loading dataset: dataset/darwin dataset.csv
+
+============================================================
+FINAL TRAINING & VISUALIZATION
+============================================================
+
+[AGENT] Result: P (Conf: 0.9847)
+
+[AGENT] Result: P (Conf: 0.9847)
+
+[AGENT] Result: P (Conf: 0.9847)
+
+[AGENT] Result: P (Conf: 0.9847)
+
+[AGENT] Result: P (Conf: 0.9847)
+
+[AGENT] Result: P (Conf: 0.9847)
+
+[AGENT] Result: P (Conf: 0.9847)
